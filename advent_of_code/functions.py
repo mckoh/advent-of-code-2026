@@ -14,11 +14,8 @@ def loader(day, year=2026):
             print(f"No data file, yet. Create backup file with name {file_path}")
             with open(file_path, "w") as backup_file:
                 backup_file.write(in_data)
-
         print("\nTHIS IS HOW YOUR DATA LOOK LIKE (Only first 5 records are shown):")
         pprint(in_data[:5])
-
         return in_data
-
     except PuzzleLockedError:
         print(f"There is no data for day {day}/{year} yet. Try it later.")
