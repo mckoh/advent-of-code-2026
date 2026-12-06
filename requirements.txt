@@ -1,2 +1,5 @@
 aocd
 jupyter
+networkx
+matplotlib
+scipy
